@@ -10,8 +10,8 @@ export default defineConfig({
     alias: {
       "~": resolve(__dirname, "./node_modules/"),
       core: resolve(__dirname, "../../themes/core/assets/js/"),
-      vue: "@vue/compat"
-    }
+      vue: "@vue/compat",
+    },
   },
   build: {
     manifest: "manifest.json",
@@ -26,16 +26,16 @@ export default defineConfig({
             },
             {
               src: "./node_modules/@ctfdio/ctfd-js/assets/images/**",
-              dest: "static/img"
-            }
+              dest: "static/img",
+            },
           ],
-          hook: "writeBundle"
-        })
+          hook: "writeBundle",
+        }),
       ],
       input: {
         "js/config": resolve(__dirname, "assets/js/config.js"),
         "js/board": resolve(__dirname, "assets/js/board.js"),
-      }
-    }
+      },
+    },
   },
 });

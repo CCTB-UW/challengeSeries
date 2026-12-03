@@ -6,8 +6,8 @@ You don't need to set anything per challenge.
 For every challenge in a series the plugin
 
 - adds an info text directly below the challenge description, e.g.
-  *"Dies ist die zweite Challenge einer Serie von vier Challenges mit insgesamt 47 Punkten.
-  Sobald diese Challenge gelöst wurde, wird die nächste Challenge der Serie freigeschaltet."*
+  _"Dies ist die zweite Challenge einer Serie von vier Challenges mit insgesamt 47 Punkten.
+  Sobald diese Challenge gelöst wurde, wird die nächste Challenge der Serie freigeschaltet."_
 - shows an icon with the position (`2/4`) in the upper right corner of the challenge button on
   the board. It shows a lock icon while the challenge is still locked, and locked challenges
   can't be opened.
@@ -16,9 +16,9 @@ For every challenge in a series the plugin
 
 `Admin → Plugins → Challenge Series` (`/admin/challengeseries`):
 
-| Toggle           | Effect                                                                                                                                                                   |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Challenge Series | Turns series building on or off for the whole site. When it's off, there is no info text, no series data and no icons.                                                  |
+| Toggle           | Effect                                                                                                                                                                     |
+| ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Challenge Series | Turns series building on or off for the whole site. When it's off, there is no info text, no series data and no icons.                                                     |
 | Series Icons     | Turns the board icons on or off. When it's on, locked series challenges set to "Hidden" behaviour are still shown on the board, with a lock icon, instead of being hidden. |
 
 Both are on by default.

@@ -1,4 +1,4 @@
 {
-    "name": "Challenge Series",
-    "route": "/admin/challengeseries"
+  "name": "Challenge Series",
+  "route": "/admin/challengeseries"
 }

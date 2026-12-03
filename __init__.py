@@ -35,12 +35,43 @@ challengeSeries = Blueprint(
 )
 
 
-ORDINALS = dict(enumerate(
-    ["first", "second", "third", "fourth", "fifth", "sixth", "seventh",
-     "eighth", "ninth", "tenth", "eleventh", "twelfth"], start=1))
-CARDINALS = dict(enumerate(
-    ["two", "three", "four", "five", "six", "seven", "eight", "nine", "ten",
-     "eleven", "twelve"], start=2))
+ORDINALS = dict(
+    enumerate(
+        [
+            "first",
+            "second",
+            "third",
+            "fourth",
+            "fifth",
+            "sixth",
+            "seventh",
+            "eighth",
+            "ninth",
+            "tenth",
+            "eleventh",
+            "twelfth",
+        ],
+        start=1,
+    )
+)
+CARDINALS = dict(
+    enumerate(
+        [
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine",
+            "ten",
+            "eleven",
+            "twelve",
+        ],
+        start=2,
+    )
+)
 
 
 # ---------------------------------------------------------------- helpers
@@ -296,7 +327,11 @@ def load(app):
             return None
         result = res[0]
         body = _unwrap(result)
-        if not body or not body.get("success") or not isinstance(body.get("data"), list):
+        if (
+            not body
+            or not body.get("success")
+            or not isinstance(body.get("data"), list)
+        ):
             return None
 
         series = build_series()
