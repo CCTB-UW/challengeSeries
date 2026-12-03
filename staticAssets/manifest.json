@@ -1,0 +1,14 @@
+{
+  "assets/js/board.js": {
+    "file": "assets/js/board-CivroHp8.js",
+    "name": "js/board",
+    "src": "assets/js/board.js",
+    "isEntry": true
+  },
+  "assets/js/config.js": {
+    "file": "assets/js/config-B_-Yax_v.js",
+    "name": "js/config",
+    "src": "assets/js/config.js",
+    "isEntry": true
+  }
+}

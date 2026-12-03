@@ -1,0 +1,40 @@
+{% extends "admin/base.html" %}
+
+{% block content %}
+<head>
+  {{ challengeseries_assets.js("assets/js/config.js") }}
+</head>
+
+<div class="jumbotron">
+  <div class="container">
+    <h1>Challenge Series</h1>
+  </div>
+</div>
+
+<div class="container">
+  <div class="form-group">
+    <table class="table">
+      <tr>
+        <th scope="col">Function</th>
+        <th scope="col">Status</th>
+        <th scope="col">Description</th>
+      </tr>
+      {% for config in configs %}
+      <tr>
+        <td>{{ config.name }}</td>
+        {% if config.toggle == "enabled" %}
+          <td><button id="{{ config.config }}" class="toggle-button align-self-center text-center btn btn-primary rounded bg-success">{{ config.toggle }}</button></td>
+        {% else %}
+          <td><button id="{{ config.config }}" class="toggle-button align-self-center text-center btn btn-primary rounded bg-danger">{{ config.toggle }}</button></td>
+        {% endif %}
+        <td><small class="form-text text-muted">{{ config.desc }}</small></td>
+      </tr>
+      {% endfor %}
+    </table>
+    <small class="text-muted">
+      Series are built automatically from the challenge requirements: a challenge
+      that has another one as prerequisite is the next challenge of that one's series.
+    </small>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,7 @@
+<template x-if="c.series">
+  <span class="challenge-series-badge" :class="c.series.locked ? 'locked' : ''"
+        :title="c.series.locked ? '{{ _('Locked: solve the previous challenge of the series first') }}' : '{{ _('Challenge series') }} ' + c.series.position + '/' + c.series.total">
+    <i :class="c.series.locked ? 'fas fa-lock' : 'fas fa-link'"></i>
+    <small x-text="c.series.position + '/' + c.series.total"></small>
+  </span>
+</template>

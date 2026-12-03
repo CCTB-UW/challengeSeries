@@ -1,0 +1,15 @@
+{%- if position == total -%}
+  {%- set position_word = _("last") -%}
+{%- elif position in ordinals -%}
+  {%- set position_word = _(ordinals[position]) -%}
+{%- else -%}
+  {%- set position_word = _("%(n)sth", n=position) -%}
+{%- endif -%}
+{%- set total_word = _(cardinals[total]) if total in cardinals else total -%}
+<div class="challenge-series-info alert alert-secondary small mt-3 mb-3" role="note">
+  <i class="fas fa-link me-1"></i>
+  {% trans position=position_word, total=total_word, points=points %}This is the {{ position }} challenge of a series of {{ total }} challenges worth {{ points }} points in total.{% endtrans %}
+  {% if next_challenge %}
+    {% trans next=_("next challenge") %}Once this challenge is solved, the {{ next }} of the series will be unlocked.{% endtrans %}
+  {% endif %}
+</div>
